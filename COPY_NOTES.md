@@ -30,8 +30,11 @@ Generated: per brief instructions. Every claim below is labeled FACT (from the b
 8.  "18 Ohio/metro cities"
     → FACT
 
-9.  "owner matches, code-violation signals, rent comps and occupancy bands"
-    → FACT (explicitly listed as investor-grade SKUs in brief)
+9.  "owner matches, code-violation signals, comps and rent bands"
+    → FACT (verbatim SKU labels from brief Line 1; "rent comps and occupancy bands" removed in r1 fix round — occupancy bands belong to the STR pilot line only)
+
+9b. "early-signal" qualifier
+    → REMOVED in r1 fix round (not in brief's FACT block; the page now claims only "off-market")
 
 10. "Pay per query. Micro-payment pricing built for high-volume research workflows (x402)."
     - "Pay per query" / "x402 micro-payments" → FACT
