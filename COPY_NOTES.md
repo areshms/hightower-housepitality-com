@@ -81,4 +81,10 @@ Generated: per brief instructions. Every claim below is labeled FACT (from the b
     - 1109 Taylor Mills Pl, Reynoldsburg, OH 43068 → FACT
     - hightowerhousepitality@gmail.com → FACT
 
+22. "Affiliate media" card (iGaming counterpart) — added per Blake 12/10: iGaming media was the designed counterpart to HMS's betslip-build side ("profit both ways"), tied to HH intentionally.
+    - Affiliate commissions from state-licensed operators → FACT (matches the LLC's prior public positioning + licensing framing)
+    - "operate no wagering systems and hold no player funds — role ends at the referral" → FACT (the compliance posture: affiliate publisher, gambling-ADJACENT not gambling-operating; matches Mercury vertical-declaration rule)
+    - "media counterpart to build-side ventures in the same markets" → FACT (user-stated model: HMS builds, HH publishes)
+    - Property rail remains the primary positioning; this card is secondary and unbadged.
+
 No invented property counts, revenue numbers, market-share figures, or partner names are used.
